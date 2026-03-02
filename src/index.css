@@ -1,0 +1,11 @@
+@import "tailwindcss";
+
+body {
+  background-color: #0f172a; 
+  color: #e2e8f0;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 6rem; /* Ithu title navbar-ku pinnadi maraiyama irukka use aagum */
+}
