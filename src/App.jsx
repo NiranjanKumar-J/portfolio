@@ -189,6 +189,22 @@ function App() {
         
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
           
+          {[
+            { title: "CSE Hub", description: "Study notes and searchable course modules for computer science students, with account registration and authentication.", repo: "CSE_Hub", stack: ["Next.js", "TypeScript", "MongoDB"] },
+            { title: "DigiMart", description: "Electronics storefront prototype with product browsing, a local cart and simulated checkout.", repo: "digimart", stack: ["HTML", "CSS", "JavaScript"] },
+            { title: "Recruiter Dashboard", description: "SWYNEX internship prototype with candidate review, status transitions, REST API integration and Playwright tests.", repo: "SWYNEX-Integrate-recruiter-dashboard", stack: ["React", "Express", "Playwright"] },
+          ].map((project) => (
+            <article key={project.repo} className="group flex flex-col min-h-64 bg-[#0a0a0c]/80 border border-white/5 hover:border-cyan-500/30 rounded-[2rem] p-6 shadow-lg transition-all">
+              <h3 className="text-xl font-bold text-white mb-3">{project.title}</h3>
+              <p className="text-gray-400 text-sm leading-relaxed mb-6 flex-grow">{project.description}</p>
+              <div className="flex flex-wrap gap-2 mb-6">{project.stack.map(technology => <span key={technology} className="px-3 py-1 text-xs rounded-full bg-cyan-500/10 text-cyan-400 border border-cyan-500/20">{technology}</span>)}</div>
+              <div className="flex items-center gap-4 mt-auto pt-4 border-t border-white/5">
+                <span className="text-xs text-amber-300">Demo under restoration</span>
+                <a href={`https://github.com/NiranjanKumar-J/${project.repo}`} target="_blank" rel="noopener noreferrer" className="text-sm text-gray-300 hover:text-white">GitHub</a>
+              </div>
+            </article>
+          ))}
+
           {/* Project 1: Snickers Rebranded Webpage */}
           <div className="group flex flex-col bg-[#0a0a0c]/80 border border-white/5 hover:border-cyan-500/30 rounded-[2rem] overflow-hidden backdrop-blur-sm transition-all duration-500 shadow-lg hover:shadow-[0_0_30px_rgba(34,211,238,0.1)] hover:-translate-y-2">
             
@@ -218,9 +234,7 @@ function App() {
               </div>
               
               <div className="flex items-center gap-4 mt-auto pt-4 border-t border-white/5">
-                <a href="https://future-fs-03-amber.vercel.app/" target="_blank" rel="noopener noreferrer" className="text-sm font-semibold text-white hover:text-cyan-400 transition-colors flex items-center gap-1">
-                  Live Site <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"></path></svg>
-                </a>
+                <span className="text-xs text-amber-300">Demo under restoration</span>
                 <a href="https://github.com/NiranjanKumar-J/FUTURE_FS_03.git" target="_blank" rel="noopener noreferrer" className="text-sm font-medium text-gray-400 hover:text-white transition-colors flex items-center gap-1">
                   GitHub <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4"></path></svg>
                 </a>
@@ -246,7 +260,7 @@ function App() {
             <div className="p-6 flex flex-col flex-grow">
               <h3 className="text-xl font-bold text-white mb-3 group-hover:text-violet-400 transition-colors">Namma Kadai</h3>
               <p className="text-gray-400 text-sm leading-relaxed mb-6 flex-grow">
-                A full-stack e-commerce platform built for local businesses. Features secure user authentication, a dynamic shopping cart, product filtering, and payment gateway integration.
+                A full-stack e-commerce platform built for local businesses. Features account flows, a shopping cart, product filtering, and checkout.
               </p>
               
               <div className="flex flex-wrap gap-2 mb-6">
@@ -256,9 +270,7 @@ function App() {
               </div>
               
               <div className="flex items-center gap-4 mt-auto pt-4 border-t border-white/5">
-                <a href="https://future-fs-02-pi-bice.vercel.app/" target="_blank" rel="noopener noreferrer" className="text-sm font-semibold text-white hover:text-violet-400 transition-colors flex items-center gap-1">
-                  Live Site <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"></path></svg>
-                </a>
+                <span className="text-xs text-amber-300">Demo under restoration</span>
                 <a href="https://github.com/NiranjanKumar-J/FUTURE_FS_02.git" target="_blank" rel="noopener noreferrer" className="text-sm font-medium text-gray-400 hover:text-white transition-colors flex items-center gap-1">
                   GitHub <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4"></path></svg>
                 </a>
@@ -284,7 +296,7 @@ function App() {
             <div className="p-6 flex flex-col flex-grow">
               <h3 className="text-xl font-bold text-white mb-3 group-hover:text-blue-400 transition-colors">EchoSyntax</h3>
               <p className="text-gray-400 text-sm leading-relaxed mb-6 flex-grow">
-                A technical web tool/application optimized for developers. Designed with a clean interface to process, validate, or format code syntax efficiently in real-time.
+                A voice-to-code hackathon prototype with code generation, explanations, an editor, and a compiler integration.
               </p>
               
               <div className="flex flex-wrap gap-2 mb-6">
@@ -294,9 +306,7 @@ function App() {
               </div>
               
               <div className="flex items-center gap-4 mt-auto pt-4 border-t border-white/5">
-                <a href="https://echo-syntax-wb28.vercel.app/" target="_blank" rel="noopener noreferrer" className="text-sm font-semibold text-white hover:text-blue-400 transition-colors flex items-center gap-1">
-                  Live Site <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"></path></svg>
-                </a>
+                <span className="text-xs text-amber-300">Demo under restoration</span>
                 <a href="https://github.com/NiranjanKumar-J/EchoSyntax.git" target="_blank" rel="noopener noreferrer" className="text-sm font-medium text-gray-400 hover:text-white transition-colors flex items-center gap-1">
                   GitHub <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4"></path></svg>
                 </a>
