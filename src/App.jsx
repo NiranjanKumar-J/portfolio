@@ -191,7 +191,8 @@ function App() {
           
           {[
             { title: "CSE Hub", description: "Study notes and searchable course modules for computer science students, with account registration and authentication.", repo: "CSE_Hub", stack: ["Next.js", "TypeScript", "MongoDB"] },
-            { title: "DigiMart", description: "Electronics storefront prototype with product browsing, a local cart and simulated checkout.", repo: "digimart", stack: ["HTML", "CSS", "JavaScript"] },
+            { title: "DigiMart", description: "Electronics storefront prototype with product browsing, a local cart and simulated checkout.", repo: "digimart", demo: "https://digimart-teal.vercel.app/", stack: ["HTML", "CSS", "JavaScript"] },
+            { title: "Restaurant Billing Demo", description: "Restaurant menu, cart, sample invoices and simulated payment flow.", repo: "Demo_Restaurant", demo: "https://demo-restaurant-ten-smoky.vercel.app/", stack: ["HTML", "CSS", "JavaScript"] },
             { title: "Recruiter Dashboard", description: "SWYNEX internship prototype with candidate review, status transitions, REST API integration and Playwright tests.", repo: "SWYNEX-Integrate-recruiter-dashboard", stack: ["React", "Express", "Playwright"] },
           ].map((project) => (
             <article key={project.repo} className="group flex flex-col min-h-64 bg-[#0a0a0c]/80 border border-white/5 hover:border-cyan-500/30 rounded-[2rem] p-6 shadow-lg transition-all">
@@ -199,7 +200,7 @@ function App() {
               <p className="text-gray-400 text-sm leading-relaxed mb-6 flex-grow">{project.description}</p>
               <div className="flex flex-wrap gap-2 mb-6">{project.stack.map(technology => <span key={technology} className="px-3 py-1 text-xs rounded-full bg-cyan-500/10 text-cyan-400 border border-cyan-500/20">{technology}</span>)}</div>
               <div className="flex items-center gap-4 mt-auto pt-4 border-t border-white/5">
-                <span className="text-xs text-amber-300">Demo under restoration</span>
+                {project.demo ? <a href={project.demo} target="_blank" rel="noopener noreferrer" className="text-sm text-cyan-400 hover:text-white">Live Demo</a> : <span className="text-xs text-amber-300">Demo under restoration</span>}
                 <a href={`https://github.com/NiranjanKumar-J/${project.repo}`} target="_blank" rel="noopener noreferrer" className="text-sm text-gray-300 hover:text-white">GitHub</a>
               </div>
             </article>
