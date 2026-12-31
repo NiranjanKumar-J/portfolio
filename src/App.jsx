@@ -190,7 +190,7 @@ function App() {
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
           
           {[
-            { title: "CSE Hub", description: "Study notes and searchable course modules for computer science students, with account registration and authentication.", repo: "CSE_Hub", stack: ["Next.js", "TypeScript", "MongoDB"] },
+            { title: "CSE Hub", description: "Study notes and searchable course modules for computer science students, with account registration and authentication.", repo: "CSE_Hub", demo: "https://cse-hub-iota.vercel.app/", stack: ["Next.js", "TypeScript", "MongoDB"] },
             { title: "DigiMart", description: "Electronics storefront prototype with product browsing, a local cart and simulated checkout.", repo: "digimart", demo: "https://digimart-teal.vercel.app/", stack: ["HTML", "CSS", "JavaScript"] },
             { title: "Restaurant Billing Demo", description: "Restaurant menu, cart, sample invoices and simulated payment flow.", repo: "Demo_Restaurant", demo: "https://demo-restaurant-ten-smoky.vercel.app/", stack: ["HTML", "CSS", "JavaScript"] },
             { title: "Recruiter Dashboard", description: "SWYNEX internship prototype with candidate review, status transitions, REST API integration and Playwright tests.", repo: "SWYNEX-Integrate-recruiter-dashboard", stack: ["React", "Express", "Playwright"] },
@@ -235,7 +235,7 @@ function App() {
               </div>
               
               <div className="flex items-center gap-4 mt-auto pt-4 border-t border-white/5">
-                <span className="text-xs text-amber-300">Demo under restoration</span>
+                <a href="https://future-fs-03-amber.vercel.app/" target="_blank" rel="noopener noreferrer" className="text-sm text-cyan-400 hover:text-white">Live Demo</a>
                 <a href="https://github.com/NiranjanKumar-J/FUTURE_FS_03.git" target="_blank" rel="noopener noreferrer" className="text-sm font-medium text-gray-400 hover:text-white transition-colors flex items-center gap-1">
                   GitHub <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4"></path></svg>
                 </a>
@@ -271,7 +271,7 @@ function App() {
               </div>
               
               <div className="flex items-center gap-4 mt-auto pt-4 border-t border-white/5">
-                <span className="text-xs text-amber-300">Demo under restoration</span>
+                <a href="https://future-fs-02-pi-bice.vercel.app/" target="_blank" rel="noopener noreferrer" className="text-sm text-cyan-400 hover:text-white">Live Demo</a>
                 <a href="https://github.com/NiranjanKumar-J/FUTURE_FS_02.git" target="_blank" rel="noopener noreferrer" className="text-sm font-medium text-gray-400 hover:text-white transition-colors flex items-center gap-1">
                   GitHub <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4"></path></svg>
                 </a>
@@ -307,7 +307,7 @@ function App() {
               </div>
               
               <div className="flex items-center gap-4 mt-auto pt-4 border-t border-white/5">
-                <span className="text-xs text-amber-300">Demo under restoration</span>
+                <a href="https://echo-syntax-wb28.vercel.app/" target="_blank" rel="noopener noreferrer" className="text-sm text-cyan-400 hover:text-white">Live Demo</a>
                 <a href="https://github.com/NiranjanKumar-J/EchoSyntax.git" target="_blank" rel="noopener noreferrer" className="text-sm font-medium text-gray-400 hover:text-white transition-colors flex items-center gap-1">
                   GitHub <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4"></path></svg>
                 </a>
