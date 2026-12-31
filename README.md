@@ -1,5 +1,7 @@
 # Niranjan Kumar J — developer portfolio
 
+**Live demo:** [https://niranjankumar-portfolio.vercel.app](https://niranjankumar-portfolio.vercel.app)
+
 Personal React and Vite portfolio featuring computer science projects, full-stack development, internship work and contact information.
 
 ## Run
